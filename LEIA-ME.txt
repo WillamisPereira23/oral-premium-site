@@ -1,0 +1,38 @@
+ORAL PREMIUM – SITE (landing page)
+===================================
+
+ESTRUTURA
+---------
+index.html          Página (conteúdo e estrutura)
+css/style.css       Estilos (cores, fontes, layout, responsivo)
+js/main.js          Scripts (WhatsApp, menu, carrossel, animações, formulário)
+assets/             Imagens do site
+  logo-op.png       Logotipo
+  equipe/           Fotos da equipe (dr-adelvan, dr-joan, dr-daniel, dra-victoria, dr-rafael)
+
+As fotos do banner, dos tratamentos e da seção "A clínica" vêm do Unsplash
+(links externos). Para usar fotos próprias, coloque-as em assets/ e troque o
+caminho no index.html (ex.: src="assets/minha-foto.jpg").
+
+COMO PUBLICAR
+-------------
+Envie TODOS os arquivos e pastas acima para a hospedagem, mantendo a mesma
+estrutura. Não abra o index.html com dois cliques para testar o formulário:
+ele precisa estar em um site (http/https) para enviar e-mail.
+
+ONDE ALTERAR
+------------
+WhatsApp ........... js/main.js  -> var raw = "79991933545";
+E-mail do orçamento  js/main.js  -> var EMAIL_CLINICA = "...";
+Instagram .......... index.html  -> procure "instagram.com/clinicaoralpremium_"
+Endereço/horários .. index.html  -> seção "onde-estamos" e rodapé
+Cores .............. css/style.css -> bloco :root no início do arquivo
+
+FORMULÁRIO DE ORÇAMENTO (FormSubmit)
+------------------------------------
+O formulário envia direto para o e-mail definido em EMAIL_CLINICA, usando o
+serviço gratuito formsubmit.co.
+Sempre que o site for publicado em um endereço novo OU o e-mail for trocado:
+  1. Envie um orçamento de teste pelo site.
+  2. Abra o e-mail "Activate FormSubmit" (veja também Spam/Promoções).
+  3. Clique em "Activate Form". Pronto: os próximos pedidos chegam normalmente.
